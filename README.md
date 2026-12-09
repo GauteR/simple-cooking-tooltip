@@ -50,6 +50,7 @@ After changing config or data files, reload with `/reload`.
 
 | Doc | Contents |
 | --- | --- |
+| [`docs/GLOSSARY.md`](docs/GLOSSARY.md) | Addon-specific terms: modules, flags, data, tooltip hooks, tests |
 | [`docs/DATA.md`](docs/DATA.md) | Where the recipe data comes from and its limits |
 | [`docs/RELEASE.md`](docs/RELEASE.md) | Local packager / GitHub Release (`gh`) / CurseForge |
 | [`CHANGELOG.md`](CHANGELOG.md) | Keep a Changelog |
