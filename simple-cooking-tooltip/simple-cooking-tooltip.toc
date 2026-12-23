@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: Simple Cooking Tooltip
-## Notes: Shows where to get a cooking ingredient and the Cooking recipes that use it (max 5, for your faction).
+## Notes: Shows where to get a cooking ingredient and which Cooking recipe to keep it for (your faction only).
 ## Author: GauteR
 ## Version: @project-version@
 ## DefaultState: enabled
