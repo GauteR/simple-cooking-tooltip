@@ -25,6 +25,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cooking skill is read through the modern profession API (`GetProfessions`, `C_TradeSkillUI`) before the old skill list, so recipes you have outgrown are hidden. `/sct` prints the detected faction and skill.
 - `scripts/publish-local.*` ran tests that do not exist in this repository.
 
+## [1.1.0] - 2026-12-23
+
+### Changed
+
+- bump version to 1.1.0
+- sync agent skills and rules
+- rewrite README in plain language and align with code
+- update CHANGELOG for v1.0.0
+- add PR skill
+- synced skills and rules
+- add GLOSSARY.md
+
 ## [1.0.0] - 2026-11-26
 
 ### Changed
