@@ -21,6 +21,6 @@ SimpleCookingTooltip.Config = {
   ZONE_GRAY_BELOW = 8,
   ADDON_NAME = "Simple Cooking Tooltip",
   -- Shown in Options when TOC ## Version: @project-version@ is not packaged yet.
-  VERSION = "1.0.0",
+  VERSION = "1.1.0",
   SLASH_COMMAND = "/sct",
 }
